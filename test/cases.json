@@ -1,0 +1,57 @@
+
+[
+    {
+        "title": "Complete_Level_Connections",
+        "input": [1, 2, 3, 4, 5, null, 7],
+        "output": [1, "#", 2, 3, "#", 4, 5, 7, "#"],
+        "description": "🌳 Connect all nodes horizontally across levels with missing children."
+    },
+    {
+        "title": "Empty_Tree",
+        "input": [],
+        "output": [],
+        "description": "🍃 Handle an empty binary tree gracefully."
+    },
+    {
+        "title": "Single_Node",
+        "input": [1],
+        "output": [1, "#"],
+        "description": "🌱 Handle a tree containing only the root node."
+    },
+    {
+        "title": "Left_Skewed_Tree",
+        "input": [1, 2, null, 3, null, 4],
+        "output": [1, "#", 2, "#", 3, "#", 4, "#"],
+        "description": "⬅️ Connect nodes across levels in a left-skewed tree."
+    },
+    {
+        "title": "Right_Skewed_Tree",
+        "input": [1, null, 2, null, 3, null, 4],
+        "output": [1, "#", 2, "#", 3, "#", 4, "#"],
+        "description": "➡️ Connect nodes across levels in a right-skewed tree."
+    },
+    {
+        "title": "Only_Left_Children",
+        "input": [1, 2, 3, 4, null, null, 7],
+        "output": [1, "#", 2, 3, "#", 4, 7, "#"],
+        "description": "🌿 Connect available children despite missing intermediate nodes."
+    },
+    {
+        "title": "Cross_Parent_Connections",
+        "input": [1, 2, 3, 4, null, null, 7],
+        "output": [1, "#", 2, 3, "#", 4, 7, "#"],
+        "description": "🔗 Connect nodes belonging to different parents at the same level."
+    },
+    {
+        "title": "Sparse_Binary_Tree",
+        "input": [1, 2, 3, 4, null, null, 5, null, 6],
+        "output": [1, "#", 2, 3, "#", 4, 5, "#", 6, "#"],
+        "description": "🌳 Handle multiple missing children across different levels."
+    },
+    {
+        "title": "Negative_Node_Values",
+        "input": [-1, -2, -3, -4, -5, null, -7],
+        "output": [-1, "#", -2, -3, "#", -4, -5, -7, "#"],
+        "description": "➖ Establish connections when tree nodes contain negative values."
+    }
+]

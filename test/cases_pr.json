@@ -1,0 +1,81 @@
+
+[
+    {
+        "title": "Empty_Tree",
+        "input": [],
+        "output": [],
+        "description": "🍃 Handle an empty binary tree without errors."
+    },
+    {
+        "title": "Single_Node",
+        "input": [1],
+        "output": [1, "#"],
+        "description": "🌱 Ensure a single root node points to NULL."
+    },
+    {
+        "title": "Two_Children",
+        "input": [1, 2, 3],
+        "output": [1, "#", 2, 3, "#"],
+        "description": "🤝 Connect two sibling nodes at the same level."
+    },
+    {
+        "title": "Complete_Level_Connections",
+        "input": [1, 2, 3, 4, 5, null, 7],
+        "output": [1, "#", 2, 3, "#", 4, 5, 7, "#"],
+        "description": "🌳 Connect nodes across levels in an incomplete binary tree."
+    },
+    {
+        "title": "Left_Skewed_Tree",
+        "input": [1, 2, null, 3, null, 4],
+        "output": [1, "#", 2, "#", 3, "#", 4, "#"],
+        "description": "⬅️ Handle a tree containing only left children."
+    },
+    {
+        "title": "Right_Skewed_Tree",
+        "input": [1, null, 2, null, 3, null, 4],
+        "output": [1, "#", 2, "#", 3, "#", 4, "#"],
+        "description": "➡️ Handle a tree containing only right children."
+    },
+    {
+        "title": "Cross_Parent_Connections",
+        "input": [1, 2, 3, 4, null, null, 7],
+        "output": [1, "#", 2, 3, "#", 4, 7, "#"],
+        "description": "🔗 Connect children belonging to different parents."
+    },
+    {
+        "title": "Alternating_Missing_Children",
+        "input": [1, 2, 3, null, 5, 6, null, 7],
+        "output": [1, "#", 2, 3, "#", 5, 6, "#", 7, "#"],
+        "description": "🧩 Handle alternating missing children across levels."
+    },
+    {
+        "title": "Deep_Sparse_Tree",
+        "input": [1, 2, 3, 4, null, null, 5, null, 6, null, null, null, 7],
+        "output": [1, "#", 2, 3, "#", 4, 5, "#", 6, "#", 7, "#"],
+        "description": "🌿 Connect nodes across multiple sparse levels."
+    },
+    {
+        "title": "Negative_Node_Values",
+        "input": [-1, -2, -3, -4, -5, null, -7],
+        "output": [-1, "#", -2, -3, "#", -4, -5, -7, "#"],
+        "description": "➖ Verify connections with negative node values."
+    },
+    {
+        "title": "Zero_Node_Values",
+        "input": [0, 0, 0, 0, null, null, 0],
+        "output": [0, "#", 0, 0, "#", 0, 0, "#"],
+        "description": "🎯 Ensure zero-valued nodes are connected correctly."
+    },
+    {
+        "title": "Repeated_Node_Values",
+        "input": [1, 1, 1, 1, 1, 1, 1],
+        "output": [1, "#", 1, 1, "#", 1, 1, "#"],
+        "description": "🔄 Handle duplicate values without confusing node connections."
+    },
+    {
+        "title": "Maximum_Node_Value",
+        "input": [100, -100, 100],
+        "output": [100, "#", -100, 100, "#"],
+        "description": "📏 Verify connections at the boundaries of node value constraints."
+    }
+]
